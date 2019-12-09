@@ -1,0 +1,1 @@
+Node.js is an asynchronous framework that is event-driven and non-blocking. ![](https://dab1nmslvvntp.cloudfront.net/wp-content/uploads/2012/10/1516152673node_event_loop.png)
