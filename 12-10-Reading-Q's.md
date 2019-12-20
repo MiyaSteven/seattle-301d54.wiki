@@ -1,2 +1,0 @@
-Readings 12/10:
-What do people do in "the office" or lab that get distracted in a collaborative, innovative and sociable space? Like they are more innovative on their own but will collaborate when they collect/organize their thoughts? 
